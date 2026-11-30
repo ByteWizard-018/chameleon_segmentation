@@ -1,0 +1,12 @@
+venv/
+.vscode/
+
+# Large data files (exceed GitHub limits)
+*.npy
+dataset.zip
+data/
+
+# Upstream git metadata of vendored chameleon/
+.chameleon-upstream-git/
+__pycache__/
+.ipynb_checkpoints/
